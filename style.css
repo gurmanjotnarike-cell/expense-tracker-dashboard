@@ -1,0 +1,286 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:roboto;
+}
+
+/* BODY */
+
+body{
+background:#f5f6fa;
+min-height:100vh;
+padding:20px;
+color:#333;
+}
+
+/* CARD STYLE */
+
+.input-section,
+.chart-container,
+.dashboard,
+.summary,
+.transactions{
+background:white;
+border:1px solid #e0e0e0;
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+border-radius:20px;
+padding:25px;
+margin-bottom:30px;
+}
+
+/* GREETING SECTION */
+
+.greeting{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:25px;
+}
+
+.greeting-text h2{
+font-size:30px;
+margin-left:20px;
+}
+
+.greeting-text p{
+color:#777;
+font-size:16px;
+margin-left:20px;
+}
+
+.profile img{
+width:55px;
+height:55px;
+border-radius:50%;
+object-fit:cover;
+margin:15px 20px;
+}
+
+/* INPUT SECTION */
+
+.input-section p{
+color:#666;
+margin-left:10px;
+}
+
+.custom-line{
+border:none;
+border-top:1px solid #e0e0e0;
+width:97%;
+margin-top:10px;
+align-self:center;
+}
+
+/* FORM GROUP */
+
+.form-group{
+display:flex;
+align-items:center;
+padding:12px 15px;
+border-radius:10px;
+border:1px solid #e0e0e0;
+font-size:14px;
+width:95%;
+margin:15px 20px;
+gap:15px;
+background:#fafafa;
+}
+
+.form-group label{
+flex:0 0 30%;
+text-align:left;
+color:#333;
+}
+
+.form-group input,
+.form-group select{
+flex:1;
+border:none;
+outline:none;
+font-size:14px;
+background:transparent;
+color:#333;
+}
+
+/* BUTTON */
+
+.form-button button{
+width:95%;
+margin:20px 20px 0;
+padding:12px;
+border-radius:10px;
+border:none;
+background:#4a6cf7;
+color:white;
+font-size:15px;
+cursor:pointer;
+transition:0.2s;
+}
+
+.form-button button:hover{
+ackground:#3955d5;
+}
+
+/* CHART CONTAINER */
+
+.chart-container{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+/* DONUT CHART */
+
+.chart-left{
+width:50%;
+display:flex;
+justify-content:center;
+}
+
+.chart-left canvas{
+width:180px !important;
+height:180px !important;
+}
+
+/* LEGEND */
+
+.chart-right{
+width:50%;
+display:flex;
+flex-direction:column;
+gap:18px;
+}
+
+.legend-item{
+display:flex;
+align-items:center;
+gap:12px;
+font-size:14px;
+}
+
+/* CATEGORY COLORS */
+
+.color{
+width:18px;
+height:18px;
+border-radius:4px;
+}
+
+.housing{background:green;}
+.food{background:red;}
+.transport{background:blue;}
+.bills{background:pink;}
+.shopping{background:orange;}
+
+/* DASHBOARD */
+
+.dashboard{
+display:flex;
+flex-direction:column;
+min-height:200px;
+}
+
+.dashboard p{
+color:#666;
+margin-left:10px;
+}
+
+.custom-lin{
+border:none;
+border-top:1px solid #e0e0e0;
+width:97%;
+margin-top:10px;
+align-self:center;
+}
+
+/* TABLE */
+
+.dash-table{
+width:100%;
+border-collapse:collapse;
+}
+
+.dash-table th,
+.dash-table td{
+padding:10px;
+text-align:left;
+}
+
+.dash-table thead{
+border-bottom:1px solid #ddd;
+}
+
+.dash-table tbody tr{
+border-bottom:1px solid #eee;
+}
+
+/* SUMMARY */
+
+.summary{
+display:flex;
+justify-content:space-between;
+align-items:center;
+min-height:200px;
+}
+
+.summary-left h4{
+margin-left:30px;
+}
+
+.total{
+font-size:45px;
+margin:10px 0 10px 30px;
+}
+
+/* TRANSACTIONS */
+
+.head{
+display:flex;
+flex-direction:row;
+}
+
+.headLeft{
+width:50%;
+margin-left:10px;
+color:#666;
+}
+
+.headRight{
+display:flex;
+justify-content:flex-end;
+width:50%;
+}
+
+.headRight button{
+border:none;
+background:#4a6cf7;
+color:white;
+font-weight:bold;
+font-size:14px;
+cursor:pointer;
+margin-right:15px;
+padding:6px 10px;
+border-radius:6px;
+}
+
+.dash-table button{
+border:1px solid grey;
+background:none;
+padding:2px;
+border-radius: 5px;
+cursor:pointer;
+font-size:14px;
+}
+
+/* TRANSACTION LIST */
+
+.transactions ul{
+list-style:none;
+}
+
+.transactions li{
+padding:10px 0;
+border-bottom:1px solid #eee;
+font-size:14px;
+}

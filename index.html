@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Expense Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="greeting">
+<div class="greeting-text">
+<h2>Hi Dear,</h2>
+<p>Good Morning</p>
+</div>
+
+<div class="profile">
+<img src="imagefirst.png" alt="profile">
+</div>
+</div>
+
+
+<div class="input-section">
+<p>Create Transaction</p>
+<hr class="custom-line">
+
+<div class="form-group">
+<label for="name">Shop/Service Name :</label>
+<input id="name" type="text" placeholder="Enter shop or service">
+</div>
+
+<div class="form-group">
+<label for="price">Amount ($) :</label>
+<input id="price" type="number" placeholder="Enter amount">
+</div>
+
+<div class="form-group">
+<label for="option">Category :</label>
+<select id="option">
+<option value="" disabled selected>Select Category</option>
+<option>Housing</option>
+<option>Food</option>
+<option>Transportation</option>
+<option>Bills & Subscriptions</option>
+<option>Shopping / Personal</option>
+</select>
+</div>
+
+<div class="form-button">
+<button onclick="storing()">Add Expense</button>
+</div>
+</div>
+
+
+<div class="chart-container">
+
+<div class="chart-left">
+<canvas id="myChart"></canvas>
+</div>
+
+<div class="chart-right">
+
+<div class="legend-item">
+<span class="color housing"></span>
+<p id="outputa"></p>
+<p>Housing</p>
+</div>
+
+<div class="legend-item">
+<span class="color food"></span>
+<p id="outputb"></p>
+<p>Food</p>
+</div>
+
+<div class="legend-item">
+<span class="color transport"></span>
+<p id="outputc"></p>
+<p>Transportation</p>
+</div>
+
+<div class="legend-item">
+<span class="color bills"></span>
+<p id="outputd"></p>
+<p>Bills & Subscriptions</p>
+</div>
+
+<div class="legend-item">
+<span class="color shopping"></span>
+<p id="outpute"></p>
+<p>Shopping / Personal</p>
+</div>
+
+</div>
+</div>
+
+
+<div class="dashboard">
+
+<p>Dashboard - Highest to Lowest</p>
+<hr class="custom-lin">
+
+<table class="dash-table">
+
+<thead>
+<tr>
+<th>Name</th>
+<th>Category</th>
+<th>Price</th>
+</tr>
+</thead>
+
+<tbody id="dashboardTable"></tbody>
+
+</table>
+
+</div>
+
+
+<div class="summary">
+
+<div class="summary-left">
+<h4>Total Spending</h4>
+<h1 id="totalAmount" class="total"></h1>
+</div>
+
+</div>
+
+
+<div class="transactions">
+
+<div class="head">
+
+<div class="headLeft">
+<p>Recent Transactions</p>
+</div>
+
+<div class="headRight">
+<a href="Recent_transections.html">
+<button>See All</button>
+</a>
+</div>
+
+</div>
+
+<hr class="custom-lin">
+
+<div class="transactions-header">
+
+<table class="dash-table">
+
+<thead>
+<tr>
+<th>Name</th>
+<th>Category</th>
+<th>Price</th>
+<th>O</th>
+</tr>
+</thead>
+
+<tbody id="output"></tbody>
+
+</table>
+
+</div>
+
+</div>
+
+
+<script src="chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
